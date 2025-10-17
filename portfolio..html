@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raga Interiors - Elegant Design Solutions</title>
+    <!-- Load Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        /* Custom styles for smooth scrolling and font */
+        html {
+            scroll-behavior: smooth;
+            font-family: 'Inter', sans-serif;
+        }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+        .section-padding {
+            padding: 80px 0;
+        }
+        /* Custom placeholder block style */
+        .placeholder-block {
+            background-color: #CBD5E0; /* Tailwind gray-400 */
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #4A5568; /* Tailwind gray-600 */
+            font-weight: 600;
+            border-radius: 0.5rem;
+            text-align: center;
+            padding: 1rem;
+        }
+        /* Style for the button in the hero section based on the screenshot */
+        .btn-primary-dark {
+            background-color: #000;
+            color: #fff;
+            border: 1px solid #000;
+            transition: all 0.3s;
+        }
+        .btn-primary-dark:hover {
+            background-color: #1A202C;
+        }
+        .btn-secondary-light {
+            background-color: #fff;
+            color: #000;
+            border: 1px solid #000;
+            transition: all 0.3s;
+        }
+        .btn-secondary-light:hover {
+            background-color: #F7FAFC;
+        }
+        
+        /* Custom style for specific placeholders to make them look more like a cover image */
+        .card-placeholder-1 { background-color: #3182CE; color: white; }
+        .card-placeholder-2 { background-color: #4A5568; color: white; }
+        .card-placeholder-3 { background-color: #9F7AEA; color: white; }
+
+    </style>
+</head>
+<body class="text-gray-700 bg-white">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center text-xl font-bold text-gray-900">
+                    Raga Interiors
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-gray-900 transition duration-150">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-gray-900 transition duration-150">About Us</a>
+                    <a href="#services" class="text-gray-600 hover:text-gray-900 transition duration-150">Services</a>
+                    <a href="#portfolio" class="text-gray-900 font-semibold transition duration-150">Portfolio</a>
+                    <a href="#contact" class="text-gray-600 hover:text-gray-900 transition duration-150">Contact</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden p-2 text-gray-500 hover:text-gray-700 focus:outline-none">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50" onclick="closeMobileMenu()">Home</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50" onclick="closeMobileMenu()">About Us</a>
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50" onclick="closeMobileMenu()">Services</a>
+                <a href="#portfolio" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 bg-gray-50" onclick="closeMobileMenu()">Portfolio</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50" onclick="closeMobileMenu()">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="section-padding pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Text Content (Left) -->
+                <div>
+                    <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
+                        Elegant Interior <br>Design Solutions
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 max-w-lg">
+                        Transform your space with our sophisticated design approach. We create timeless interiors that reflect your personality and lifestyle.
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="#portfolio" class="px-8 py-3 rounded-md font-medium text-base btn-primary-dark shadow-md hover:shadow-lg">
+                            View Portfolio
+                        </a>
+                        <a href="#contact" class="px-8 py-3 rounded-md font-medium text-base btn-secondary-light shadow-md hover:shadow-lg">
+                            Get Consultation
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Image Placeholder (Right) -->
+                <div>
+                    <div class="placeholder-block">
+                        Modern Living Room Design
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section id="about" class="section-padding bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Image Placeholder (Left) -->
+                <div class="order-2 md:order-1">
+                    <div class="placeholder-block">
+                        Design Studio Interior
+                    </div>
+                </div>
+
+                <!-- Text Content (Right) -->
+                <div class="order-1 md:order-2">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">About Raga Interiors</h2>
+                    <p class="text-lg text-gray-600 mb-6">
+                        With over a decade of experience in luxury interior design, we specialize in creating sophisticated spaces that blend functionality with aesthetic excellence.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Our team of expert designers works closely with clients to understand their vision and bring it to life through meticulous planning and attention to detail.
+                    </p>
+
+                    <!-- Stats -->
+                    <div class="flex space-x-12">
+                        <div>
+                            <p class="text-4xl font-extrabold text-gray-900">150+</p>
+                            <p class="text-gray-600">Projects Completed</p>
+                        </div>
+                        <div>
+                            <p class="text-4xl font-extrabold text-gray-900">12+</p>
+                            <p class="text-gray-600">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Services Section -->
+    <section id="services" class="bg-white section-padding">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Services Page Header Style -->
+            <div class="text-center mb-16">
+                <p class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Our Expertise</p>
+                <h2 class="text-5xl font-extrabold text-gray-900 mt-2 mb-4">Comprehensive Interior Design Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    From initial concept development to final installation, we manage every detail to deliver beautiful, functional, and timeless spaces.
+                </p>
+            </div>
+
+            <!-- Detailed Service Cards Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <!-- Service 1: Residential Design -->
+                <div class="group bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border border-gray-100">
+                    <div class="p-4 bg-black text-white w-min rounded-full mb-6 transition duration-300 group-hover:bg-gray-800">
+                        <i class="fa-solid fa-couch text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Residential Interiors</h3>
+                    <p class="text-gray-600 mb-4">
+                        We specialize in luxury home design, including apartments, villas, and custom residences. We focus on creating personalized sanctuaries that reflect individual taste.
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2 list-none pl-0">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-xs text-black mr-2"></i> Custom Furniture Design</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-xs text-black mr-2"></i> Space Planning & Layout</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-xs text-black mr-2"></i> Material & Finish Selection</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2: Commercial Design -->
+                <div class="group bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border border-gray-100">
+                    <div class="p-4 bg-black text-white w-min rounded-full mb-6 transition duration-300 group-hover:bg-gray-800">
+                        <i class="fa-solid fa-building text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Commercial Spaces</h3>
+                    <p class="text-gray-600 mb-4">
+                        Designing high-impact commercial environments like offices, retail stores, and hospitality venues that drive productivity and customer engagement.
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2 list-none pl-0">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-xs text-black mr-2"></i> Workplace Strategy</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-xs text-black mr-2"></i> Brand Integration</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-xs text-black mr-2"></i> Ergonomic Layouts</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3: Design Consultation -->
+                <div class="group bg-gray-50 p-8 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 border border-gray-100">
+                    <div class="p-4 bg-black text-white w-min rounded-full mb-6 transition duration-300 group-hover:bg-gray-800">
+                        <i class="fa-solid fa-palette text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Full Design Consultation</h3>
+                    <p class="text-gray-600 mb-4">
+                        For clients who need professional input, we offer focused consultations on specific design challenges, color schemes, or material sourcing.
+                    </p>
+                    <ul class="text-sm text-gray-700 space-y-2 list-none pl-0">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-xs text-black mr-2"></i> Hourly Design Advice</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-xs text-black mr-2"></i> Budget Planning & Analysis</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-xs text-black mr-2"></i> Lighting & Art Selection</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Our Process Section -->
+            <div class="mt-24 pt-12 border-t border-gray-200">
+                <h3 class="text-3xl font-bold text-gray-900 text-center mb-12">Our Proven Design Process</h3>
+                
+                <div class="grid md:grid-cols-4 gap-8 text-center">
+                    
+                    <!-- Step 1 -->
+                    <div class="relative p-6 rounded-lg">
+                        <div class="text-4xl font-extrabold text-black mb-3">01</div>
+                        <h4 class="text-xl font-semibold text-gray-900 mb-3">Discovery</h4>
+                        <p class="text-gray-600 text-sm">Initial meeting, brief analysis, and site inspection to understand your needs and constraints.</p>
+                        <div class="hidden md:block absolute top-10 right-[-40px] w-20 border-t-2 border-dashed border-gray-300"></div>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="relative p-6 rounded-lg">
+                        <div class="text-4xl font-extrabold text-black mb-3">02</div>
+                        <h4 class="text-xl font-semibold text-gray-900 mb-3">Concept</h4>
+                        <p class="text-gray-600 text-sm">Development of mood boards, 3D renderings, and preliminary layouts for client approval.</p>
+                        <div class="hidden md:block absolute top-10 right-[-40px] w-20 border-t-2 border-dashed border-gray-300"></div>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="relative p-6 rounded-lg">
+                        <div class="text-4xl font-extrabold text-black mb-3">03</div>
+                        <h4 class="text-xl font-semibold text-gray-900 mb-3">Execution</h4>
+                        <p class="text-gray-600 text-sm">Sourcing, procurement, contractor management, and site supervision for quality control.</p>
+                        <div class="hidden md:block absolute top-10 right-[-40px] w-20 border-t-2 border-dashed border-gray-300"></div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="relative p-6 rounded-lg">
+                        <div class="text-4xl font-extrabold text-black mb-3">04</div>
+                        <h4 class="text-xl font-semibold text-gray-900 mb-3">Handover</h4>
+                        <p class="text-gray-600 text-sm">Final staging, walk-through, and delivery of documentation for your completed space.</p>
+                    </div>
+
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- 4. Portfolio Section (Updated with Modal Triggers) -->
+    <section id="portfolio" class="section-padding bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Portfolio Page Header Style -->
+            <div class="text-center mb-16">
+                <p class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Our Creative Work</p>
+                <h2 class="text-5xl font-extrabold text-gray-900 mt-2 mb-4">Discover Our Signature Projects</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    A curated selection of the projects where we brought client visions to life with passion and precision. Click any card to view the full project carousel.
+                </p>
+            </div>
+
+            <!-- Horizontal Scrolling Showcase (Retaining for visual interest) -->
+            
+
+            <!-- Recent Projects Grid (Now triggering Modals) -->
+            
+
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Project Card 1: Luxury Apartment -->
+                <div onclick="openModal('projectModal1')" class="group bg-white rounded-lg overflow-hidden shadow-lg border border-gray-100 transition duration-300 hover:shadow-xl transform hover:-translate-y-0.5 cursor-pointer">
+                    <div class="h-64 placeholder-block text-xl font-medium transition duration-300 group-hover:opacity-95 card-placeholder-1">
+                        Luxury Apartment (Click to View)
+                    </div>
+                    <div class="p-6 text-left">
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Luxury Apartment</h4>
+                        <p class="text-gray-600 text-sm">Contemporary design with minimalist aesthetics</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 2: Executive Office -->
+                <div onclick="openModal('projectModal2')" class="group bg-white rounded-lg overflow-hidden shadow-lg border border-gray-100 transition duration-300 hover:shadow-xl transform hover:-translate-y-0.5 cursor-pointer">
+                    <div class="h-64 placeholder-block text-xl font-medium transition duration-300 group-hover:opacity-95 card-placeholder-2">
+                        Executive Office (Click to View)
+                    </div>
+                    <div class="p-6 text-left">
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Executive Office</h4>
+                        <p class="text-gray-600 text-sm">Professional workspace with elegant finishes</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 3: Family Residence -->
+                <div onclick="openModal('projectModal3')" class="group bg-white rounded-lg overflow-hidden shadow-lg border border-gray-100 transition duration-300 hover:shadow-xl transform hover:-translate-y-0.5 cursor-pointer">
+                    <div class="h-64 placeholder-block text-xl font-medium transition duration-300 group-hover:opacity-95 card-placeholder-3">
+                        Family Residence (Click to View)
+                    </div>
+                    <div class="p-6 text-left">
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Family Residence</h4>
+                        <p class="text-gray-600 text-sm">Warm and inviting spaces for family living</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#contact" class="px-8 py-3 rounded-md font-medium text-base btn-primary-dark shadow-md hover:shadow-lg">
+                    Request Full Portfolio
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. Testimonials Section -->
+    <section class="section-padding">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-4">Client Testimonials</h2>
+            <p class="text-lg text-gray-600 mb-16">
+                What our clients say about working with Raga Interiors
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial Card 1 -->
+                <div class="bg-white p-6 border border-gray-200 rounded-lg shadow-md text-left">
+                    <div class="flex items-center mb-4">
+                        <i class="fa-solid fa-user-circle text-4xl text-gray-400 mr-4"></i>
+                        <div>
+                            <p class="font-semibold text-gray-900">Sarah Johnson</p>
+                            <p class="text-sm text-gray-500">Homeowner</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        "Raga Interiors transformed our home beyond our expectations. Their attention to detail and professional approach made the entire process seamless."
+                    </p>
+                </div>
+
+                <!-- Testimonial Card 2 -->
+                <div class="bg-white p-6 border border-gray-200 rounded-lg shadow-md text-left">
+                    <div class="flex items-center mb-4">
+                        <i class="fa-solid fa-user-circle text-4xl text-gray-400 mr-4"></i>
+                        <div>
+                            <p class="font-semibold text-gray-900">Michael Chen</p>
+                            <p class="text-sm text-gray-500">Business Owner</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        "The team delivered an exceptional office design that perfectly reflects our brand identity. Highly recommended for commercial projects."
+                    </p>
+                </div>
+
+                <!-- Testimonial Card 3 -->
+                <div class="bg-white p-6 border border-gray-200 rounded-lg shadow-md text-left">
+                    <div class="flex items-center mb-4">
+                        <i class="fa-solid fa-user-circle text-4xl text-gray-400 mr-4"></i>
+                        <div>
+                            <p class="font-semibold text-gray-900">Emily Davis</p>
+                            <p class="text-sm text-gray-500">Interior Enthusiast</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        "Working with Raga Interiors was a dream. They listened to our needs and created a space that truly feels like home."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ 
+
+    <!-- 7. Footer -->
+    <footer class="bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Col 1: Logo & Description -->
+                <div class="col-span-2 md:col-span-1">
+                    <a href="#home" class="flex items-center text-xl font-bold text-gray-900 mb-4">
+                        Raga Interiors
+                    </a>
+                    <p class="text-gray-600 text-sm max-w-xs">
+                        Creating sophisticated interior spaces that blend functionality with aesthetic excellence.
+                    </p>
+                </div>
+
+                <!-- Col 2: Services -->
+                <div>
+                    <h4 class="font-semibold text-gray-900 mb-4">Services</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#services" class="text-gray-600 hover:text-gray-900">Residential Design</a></li>
+                        <li><a href="#services" class="text-gray-600 hover:text-gray-900">Commercial Design</a></li>
+                        <li><a href="#services" class="text-gray-600 hover:text-gray-900">Consultation</a></li>
+                        <li><a href="#services" class="text-gray-600 hover:text-gray-900">Project Management</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact -->
+                <div>
+                    <h4 class="font-semibold text-gray-900 mb-4">Contact</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-phone w-4 mr-2 text-gray-500"></i>
+                            <span class="text-gray-600">+1 (555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-envelope w-4 mr-2 text-gray-500"></i>
+                            <span class="text-gray-600">info@ragainteriors.com</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-map-marker-alt w-4 mt-1 mr-2 text-gray-500"></i>
+                            <span class="text-gray-600">123 Design Street, NY 10001</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Follow Us -->
+                <div>
+                    <h4 class="font-semibold text-gray-900 mb-4">Follow Us</h4>
+                    <div class="flex space-x-4 text-xl">
+                        <a href="#" class="text-gray-500 hover:text-gray-900 transition duration-150"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="text-gray-500 hover:text-gray-900 transition duration-150"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="text-gray-500 hover:text-gray-900 transition duration-150"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 border-t border-gray-100 text-center">
+            <p class="text-sm text-gray-500">&copy; 2025 Raga Interiors. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <!-- ============================================= -->
+    <!-- ========== PROJECT MODALS (Tailwind/JS) ========== -->
+    <!-- ============================================= -->
+    
+    <!-- Modal 1: Luxury Apartment -->
+    <div id="projectModal1" class="fixed inset-0 z-[9999] hidden bg-black bg-opacity-90 overflow-y-auto" role="dialog" aria-modal="true">
+        <div class="min-h-screen flex items-center justify-center p-4">
+            <!-- Modal Content -->
+            <div class="relative bg-white w-full max-w-5xl mx-auto rounded-xl shadow-2xl p-6 md:p-10">
+                
+                <!-- Close Button -->
+                <button type="button" class="absolute top-4 right-4 text-gray-600 hover:text-gray-900 transition" onclick="closeModal('projectModal1')">
+                    <i class="fa-solid fa-xmark text-3xl"></i>
+                </button>
+                
+                <h3 class="text-3xl font-bold text-gray-900 mb-6">Luxury Apartment Project Details</h3>
+                
+                <!-- Carousel Container -->
+                <div id="carousel1" class="relative w-full overflow-hidden rounded-lg mb-6">
+                    <!-- Carousel Track / Images -->
+                    <div class="flex transition-transform duration-500 ease-in-out" data-carousel-track>
+                        <!-- Slide 1 -->
+                        <div class="flex-shrink-0 w-full h-96 placeholder-block text-xl text-white font-semibold" style="background-color: #3182CE;">
+                            Luxury Apartment: View 1 (Main Living Area)
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="flex-shrink-0 w-full h-96 placeholder-block text-xl text-white font-semibold" style="background-color: #D69E2E;">
+                            Luxury Apartment: View 2 (Designer Kitchen)
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="flex-shrink-0 w-full h-96 placeholder-block text-xl text-white font-semibold" style="background-color: #38A169;">
+                            Luxury Apartment: View 3 (Master Bedroom)
+                        </div>
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <button onclick="prevSlide('carousel1')" class="absolute top-1/2 left-0 transform -translate-y-1/2 p-3 bg-black bg-opacity-50 text-white rounded-r-lg hover:bg-opacity-75 transition focus:outline-none">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button onclick="nextSlide('carousel1')" class="absolute top-1/2 right-0 transform -translate-y-1/2 p-3 bg-black bg-opacity-50 text-white rounded-l-lg hover:bg-opacity-75 transition focus:outline-none">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Project Description -->
+                <div class="text-gray-700">
+                    <h4 class="text-2xl font-semibold mb-3">Project Summary</h4>
+                    <p class="mb-4">A high-end residential project focused on maximizing natural light and utilizing clean lines. The design emphasizes open-plan living, premium custom materials, and a sophisticated neutral color palette.</p>
+                    <p class="text-sm font-medium">Location: Metropolitan Tower, New York | Completion: Q2 2024</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Executive Office -->
+    <div id="projectModal2" class="fixed inset-0 z-[9999] hidden bg-black bg-opacity-90 overflow-y-auto" role="dialog" aria-modal="true">
+        <div class="min-h-screen flex items-center justify-center p-4">
+            <!-- Modal Content -->
+            <div class="relative bg-white w-full max-w-5xl mx-auto rounded-xl shadow-2xl p-6 md:p-10">
+                
+                <!-- Close Button -->
+                <button type="button" class="absolute top-4 right-4 text-gray-600 hover:text-gray-900 transition" onclick="closeModal('projectModal2')">
+                    <i class="fa-solid fa-xmark text-3xl"></i>
+                </button>
+                
+                <h3 class="text-3xl font-bold text-gray-900 mb-6">Executive Office Project Details</h3>
+                
+                <!-- Carousel Container -->
+                <div id="carousel2" class="relative w-full overflow-hidden rounded-lg mb-6">
+                    <!-- Carousel Track / Images -->
+                    <div class="flex transition-transform duration-500 ease-in-out" data-carousel-track>
+                        <!-- Slide 1 -->
+                        <div class="flex-shrink-0 w-full h-96 placeholder-block text-xl text-white font-semibold" style="background-color: #4A5568;">
+                            Executive Office: View 1 (Executive Desk & Wall Unit)
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="flex-shrink-0 w-full h-96 placeholder-block text-xl text-white font-semibold" style="background-color: #2D3748;">
+                            Executive Office: View 2 (Conference Room)
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="flex-shrink-0 w-full h-96 placeholder-block text-xl text-white font-semibold" style="background-color: #1A202C;">
+                            Executive Office: View 3 (Lobby and Reception)
+                        </div>
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <button onclick="prevSlide('carousel2')" class="absolute top-1/2 left-0 transform -translate-y-1/2 p-3 bg-black bg-opacity-50 text-white rounded-r-lg hover:bg-opacity-75 transition focus:outline-none">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button onclick="nextSlide('carousel2')" class="absolute top-1/2 right-0 transform -translate-y-1/2 p-3 bg-black bg-opacity-50 text-white rounded-l-lg hover:bg-opacity-75 transition focus:outline-none">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Project Description -->
+                <div class="text-gray-700">
+                    <h4 class="text-2xl font-semibold mb-3">Project Summary</h4>
+                    <p class="mb-4">Designed a modern and efficient workspace for a growing tech firm. Key features include ergonomic furniture, acoustic paneling, and integrated technology for seamless collaboration.</p>
+                    <p class="text-sm font-medium">Location: Downtown Financial District, SF | Completion: Q4 2023</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Family Residence -->
+    <div id="projectModal3" class="fixed inset-0 z-[9999] hidden bg-black bg-opacity-90 overflow-y-auto" role="dialog" aria-modal="true">
+        <div class="min-h-screen flex items-center justify-center p-4">
+            <!-- Modal Content -->
+            <div class="relative bg-white w-full max-w-5xl mx-auto rounded-xl shadow-2xl p-6 md:p-10">
+                
+                <!-- Close Button -->
+                <button type="button" class="absolute top-4 right-4 text-gray-600 hover:text-gray-900 transition" onclick="closeModal('projectModal3')">
+                    <i class="fa-solid fa-xmark text-3xl"></i>
+                </button>
+                
+                <h3 class="text-3xl font-bold text-gray-900 mb-6">Family Residence Project Details</h3>
+                
+                <!-- Carousel Container -->
+                <div id="carousel3" class="relative w-full overflow-hidden rounded-lg mb-6">
+                    <!-- Carousel Track / Images -->
+                    <div class="flex transition-transform duration-500 ease-in-out" data-carousel-track>
+                        <!-- Slide 1 -->
+                        <div class="flex-shrink-0 w-full h-96 placeholder-block text-xl text-white font-semibold" style="background-color: #9F7AEA;">
+                            Family Residence: View 1 (Cozy Living Space)
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="flex-shrink-0 w-full h-96 placeholder-block text-xl text-white font-semibold" style="background-color: #4299E1;">
+                            Family Residence: View 2 (Functional Mudroom)
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="flex-shrink-0 w-full h-96 placeholder-block text-xl text-white font-semibold" style="background-color: #ECC94B;">
+                            Family Residence: View 3 (Outdoor Patio/Sunroom)
+                        </div>
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <button onclick="prevSlide('carousel3')" class="absolute top-1/2 left-0 transform -translate-y-1/2 p-3 bg-black bg-opacity-50 text-white rounded-r-lg hover:bg-opacity-75 transition focus:outline-none">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button onclick="nextSlide('carousel3')" class="absolute top-1/2 right-0 transform -translate-y-1/2 p-3 bg-black bg-opacity-50 text-white rounded-l-lg hover:bg-opacity-75 transition focus:outline-none">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Project Description -->
+                <div class="text-gray-700">
+                    <h4 class="text-2xl font-semibold mb-3">Project Summary</h4>
+                    <p class="mb-4">Designed a warm, durable, and inviting residence perfect for a large family. Focus was placed on child-friendly materials, abundant storage, and multi-functional spaces.</p>
+                    <p class="text-sm font-medium">Location: Suburban Area, Dallas | Completion: Q1 2024</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        // JavaScript for Mobile Menu Toggle and Smooth Scroll
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+        }
+
+        mobileMenuButton.addEventListener('click', toggleMobileMenu);
+
+        // Smooth scrolling for all anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // =============================================
+        // ========== MODAL AND CAROUSEL LOGIC ==========
+        // =============================================
+
+        // Stores the current slide index for each carousel
+        const currentSlides = {
+            carousel1: 0,
+            carousel2: 0,
+            carousel3: 0
+        };
+
+        // Function to open a modal
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.remove('hidden');
+                document.body.classList.add('overflow-hidden'); // Disable background scrolling
+            }
+        }
+
+        // Function to close a modal
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.add('hidden');
+                document.body.classList.remove('overflow-hidden'); // Restore background scrolling
+            }
+        }
+        
+        // Function to update the carousel position
+        function updateCarousel(carouselId) {
+            const carousel = document.getElementById(carouselId);
+            const track = carousel.querySelector('[data-carousel-track]');
+            const slides = track.children;
+            const totalSlides = slides.length;
+
+            if (currentSlides[carouselId] < 0) {
+                currentSlides[carouselId] = totalSlides - 1; // Loop to last
+            } else if (currentSlides[carouselId] >= totalSlides) {
+                currentSlides[carouselId] = 0; // Loop to first
+            }
+
+            const offset = -currentSlides[carouselId] * 100;
+            track.style.transform = `translateX(${offset}%)`;
+        }
+
+        // Function to go to the next slide
+        function nextSlide(carouselId) {
+            currentSlides[carouselId]++;
+            updateCarousel(carouselId);
+        }
+
+        // Function to go to the previous slide
+        function prevSlide(carouselId) {
+            currentSlides[carouselId]--;
+            updateCarousel(carouselId);
+        }
+    </script>
+
+</body>
+</html>
